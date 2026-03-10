@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+  <div class="sparkle one"></div>
+  <div class="sparkle two"></div>
+  <div class="sparkle three"></div>
+  <div class="sparkle four"></div>
+
+  <main class="stage">
+    <section class="card">
+      <p class="eyebrow">Just for you</p>
+      <h1 class="title">Open the gift</h1>
+      <p class="subtitle">กดปุ่มด้านล่าง แล้วรอเคานต์ดาวน์ 5 วินาที</p>
+      <button class="gift-button" id="giftButton" type="button">OPEN GIFT</button>
+    </section>
+  </main>
+
+  <section class="gift-overlay" id="giftOverlay" aria-hidden="true">
+    <div class="gift-panel countdown-panel" id="countdownPanel">
+      <p class="gift-kicker">Your gift is opening in</p>
+      <div class="count-number" id="countNumber">5</div>
+      <p class="gift-hint">เตรียมตัวนะ อีก 5 วินาที</p>
+    </div>
+
+    <div class="gift-panel reveal-panel" id="revealPanel" hidden>
+      <canvas id="heart" class="dna-heart-canvas"></canvas>
+      <button class="gift-close gift-close-floating" id="giftClose" type="button">CLOSE</button>
+    </div>
+  </section>
+
+  <script src="./page5.js"></script>
+</body>
+</html>
